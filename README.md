@@ -2,6 +2,8 @@
 
 A line-following robot with no microcontroller. Sensor reading, calibration, position estimation, steering control and motor PWM are all written in Verilog and run as hardware on a Sipeed Tang Nano 9K FPGA at 27 MHz.
 
+<img src="docs/robot.jpg" alt="The FPGA line follower with its curved sensor array" width="480">
+
 ## Signal chain
 
 ```mermaid
